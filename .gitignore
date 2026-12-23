@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.egg-info/
+dist/*
+!dist/memory-os-skill.zip
+build/
+.venv/
