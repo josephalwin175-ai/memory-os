@@ -1,0 +1,20 @@
+{
+  "name": "memory-os",
+  "version": "0.2.0",
+  "description": "Project memory that is checked against your repo, plus a profiler that shows where your Claude Code tokens go.",
+  "author": {
+    "name": "Alwin"
+  },
+  "license": "MIT",
+  "mcpServers": {
+    "memory-os": {
+      "command": "python",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/bin/mos.py",
+        "mcp"
+      ]
+    }
+  },
+  "homepage": "https://github.com/josephalwin175-ai/memory-os",
+  "repository": "https://github.com/josephalwin175-ai/memory-os"
+}
